@@ -1,0 +1,40 @@
+.c-pagination {
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__item {
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 44px;
+    height: 50px;
+    font-size: 1.8em;
+    border: 1px solid #000;
+    background-color: #fff;
+    color: #000;
+    text-decoration: none;
+    transition: background-color 0.3s, color 0.3s;
+
+    &:hover,
+    &.is-current {
+      background-color: #000;
+      color: #fff;
+    }
+  }
+  @media screen and (max-width: 767px) {
+
+    &__item {
+      width: 44px;
+      height: 44px;
+      font-size: 1.6em;
+    }
+  }
+}
