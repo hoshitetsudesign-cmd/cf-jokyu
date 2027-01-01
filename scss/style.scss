@@ -14,6 +14,7 @@
 @use './project/p-not-found';
 @use './project/p-contact';
 @use './project/p-contact-send';
+@use './project/p-result';
 @use './project/p-blog';
 
 // componentフォルダ
@@ -22,5 +23,6 @@
 @use './object/component/c-checkbox';
 @use './object/component/c-input';
 @use './object/component/c-page-top';
+@use './object/component/c-lavel';
 @use './object/component/c-pagination';
 @use './object/component/c-page-heading';
