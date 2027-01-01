@@ -1,0 +1,112 @@
+@use "../common/variable" as var;
+
+// footerテンプレート4
+.l-footer {
+    padding: 44px 20px 50px;
+    background-color: var.$red-bg;
+
+    
+    // ロゴ
+    &__logo {
+        margin-top: 22px;
+        img{
+            margin: 0 auto 0;
+            width: 32.03px;
+            height: 49.35px;
+        }
+    }
+    // メニュー
+    &__menu {
+        max-width: 880px;
+        margin: 0 auto 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    // メニューカラム
+    &__link {
+        padding-top: 20px;
+        font-size: 1.5rem;
+        text-align: center;
+        color: white;
+        a{
+            color: var.$white-font;
+            font-size: 1.7rem;
+            line-height: 33px;
+        }
+    }
+    &__link:not(:last-child){
+        margin-right: 30px;
+    }
+    
+    // sns
+    &__social {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        &__list.twitter{ 
+            img{
+                width: 22.37px;
+                height: 18.18px;
+            }
+        }
+        &__list.facebook{ 
+            img{
+                width: 22.46px;
+                height: 22.33px;
+            }
+        }
+        &__list.youtube{ 
+            img{
+                width: 22.34px;
+                height: 15.64px;
+            }
+        }
+        &__list.instagram{ 
+            img{
+                width: 19.8px;
+                height: 19.8px;
+            }
+        }
+        &__list:not(:last-child){
+            margin-right: 12px;
+        }
+
+    }
+
+    // コピー
+    &__copy {
+        padding-top: 23px;
+        font-size: 1.5rem;
+        line-height: px;
+        text-align: center;
+        color: var.$white-font;
+
+    }
+
+}
+
+@media screen and (max-width:768px) {
+    // footerテンプレート4
+    .l-footer {
+    
+    // ロゴ
+    &__logo {
+        margin-top: 19px;
+    }
+    // メニューカラム
+    &__link {
+        padding-top: 20px;
+        font-size: 1.5rem;
+        a{
+            line-height: 20px;
+        }
+    }
+    
+    // sns
+    &__social {
+        margin-top: 16px;
+    }
+    
+    }
+}
