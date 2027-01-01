@@ -10,4 +10,12 @@
 
 // projectフォルダ
 @use './project/index';
+@use './project/p-not-found';
+@use './project/p-contact';
+@use './project/p-contact-send';
 
+// componentフォルダ
+@use './object/component/c-button';
+@use './object/component/c-text';
+@use './object/component/c-checkbox';
+@use './object/component/c-input';

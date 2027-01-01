@@ -1,3 +1,4 @@
+@charset "UTF-8";
 html, body, div, span, applet, object, iframe,
 h1, h2, h3, h4, h5, h6, p, blockquote, pre,
 a, abbr, acronym, address, big, cite, code,
@@ -108,7 +109,7 @@ a {
 .p-breadcrumb__list {
   display: flex;
   flex-wrap: wrap;
-  max-width: 840px;
+  max-width: 880px;
   gap: 0 20px;
   margin: 0 auto;
   padding: 0 20px;
@@ -202,7 +203,8 @@ a {
 }
 .l-header__logo {
   font-size: 1.5rem;
-  padding: 14px 0px 14px 20px;
+  font-weight: bold;
+  padding: 14px 0px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -332,6 +334,7 @@ a {
   background-color: #CB0000;
   width: 80vw;
   position: fixed;
+  z-index: 999;
   top: 50px;
   right: 0;
 }
@@ -343,7 +346,6 @@ a {
   display: block;
   color: #fff;
   font-size: 1.8rem;
-  font-weight: bold;
   line-height: 33px;
   text-align: left;
 }
@@ -431,5 +433,161 @@ a {
   .l-footer__social {
     margin-top: 16px;
   }
+}
+.p-not-found {
+  box-sizing: border-box;
+  width: calc(100% - 40px);
+  max-width: 880px;
+  text-align: center;
+  margin: 67px auto 90px;
+}
+.p-not-found .c-text {
+  text-align: center;
+}
+@media screen and (max-width: 767px) {
+  .p-not-found {
+    margin: 47px auto 90px;
+  }
+}
+.p-not-found__button {
+  margin-top: 40px;
+}
+
+.p-contact__lead {
+  text-align: center;
+}
+@media screen and (max-width: 767px) {
+  .p-contact__lead {
+    text-align: left;
+  }
+}
+
+.p-contact {
+  box-sizing: border-box;
+  width: calc(100% - 40px);
+  max-width: 880px;
+  margin: 67px auto 100px;
+}
+@media screen and (max-width: 767px) {
+  .p-contact {
+    margin: 47px auto 108px;
+  }
+}
+.p-contact__lead {
+  line-height: 30px;
+}
+.p-contact__form {
+  margin-top: 40px;
+  font-size: 2rem;
+}
+@media screen and (max-width: 767px) {
+  .p-contact__form {
+    font-size: 1.8rem;
+  }
+}
+.p-contact__row {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 10px 20px;
+  align-items: start;
+}
+.p-contact__row + .p-contact__row {
+  margin-top: 30px;
+}
+@media screen and (max-width: 767px) {
+  .p-contact__row {
+    grid-template-columns: 1fr;
+  }
+  .p-contact__row + .p-contact__row {
+    margin-top: 20px;
+  }
+}
+.p-contact__button {
+  margin-top: 40px;
+}
+
+.p-thanks {
+  box-sizing: border-box;
+  width: calc(100% - 40px);
+  max-width: 880px;
+  text-align: center;
+  margin: 67px auto 90px;
+}
+.p-thanks .c-text {
+  text-align: center;
+}
+@media screen and (max-width: 767px) {
+  .p-thanks {
+    margin: 47px auto 50px;
+  }
+}
+.p-thanks__button {
+  margin-top: 40px;
+}
+
+.c-button {
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 250px;
+  height: 50px;
+  margin: 0 auto;
+  border: 1px solid #CB0000;
+  border-radius: 0;
+  background-color: #CB0000;
+  color: #fff;
+  font-size: 2.5rem;
+  text-decoration: none;
+}
+@media screen and (max-width: 767px) {
+  .c-button {
+    width: 100%;
+    max-width: 500px;
+    font-size: 2rem;
+  }
+}
+
+/* ボタンのホバー時のスタイル */
+.c-button:hover {
+  background-color: #fff;
+  color: #CB0000;
+  transition: all 0.3s ease;
+}
+
+.c-text {
+  margin: 0;
+  font-size: 1.8rem;
+}
+@media screen and (max-width: 767px) {
+  .c-text {
+    font-size: 1.6rem;
+  }
+}
+
+.c-checkbox {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.c-checkbox__item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.c-input {
+  box-sizing: border-box;
+  width: 100%;
+  height: 40px;
+  padding: 0 10px;
+  border: 1px solid #ccc;
+  font: inherit;
+}
+.c-input--textarea {
+  height: 300px;
+  padding: 10px;
+  resize: vertical;
 }
 /*# sourceMappingURL=style.css.map */

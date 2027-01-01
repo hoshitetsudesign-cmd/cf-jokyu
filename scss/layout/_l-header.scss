@@ -13,7 +13,8 @@
     }
     &__logo {
         font-size: 1.5rem;
-        padding: 14px 0px 14px 20px;
+        font-weight: bold;
+        padding: 14px 0px;
         display: flex;
         justify-content: space-between;
         align-items: center;
@@ -157,6 +158,7 @@
     background-color: var.$red-bg;
     width: 80vw;
     position: fixed;
+    z-index: 999;
     top: 50px;
     right: 0;
     &__list {
@@ -166,7 +168,6 @@
             display: block;
             color: var.$white-font;
             font-size: 1.8rem;
-            font-weight: bold;
             line-height: 33px;
             text-align: left;
         }

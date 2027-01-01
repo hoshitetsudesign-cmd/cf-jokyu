@@ -1,0 +1,19 @@
+.p-not-found {
+  box-sizing: border-box;
+  width: calc(100% - 40px);
+  max-width: 880px;
+  text-align: center;
+  margin: 67px auto 90px; // 上：KV・パンくずとの間隔／下：フッターとの間隔
+
+  .c-text {
+    text-align: center;
+  }
+
+  @media screen and (max-width: 767px) {
+    margin: 47px auto 90px;
+  }
+
+  &__button {
+    margin-top: 40px;
+  }
+}

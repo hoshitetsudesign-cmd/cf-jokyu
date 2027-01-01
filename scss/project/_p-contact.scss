@@ -1,0 +1,56 @@
+
+.p-contact__lead {
+  text-align: center;
+
+  @media screen and (max-width: 767px) {
+    text-align: left;
+  }
+}
+
+
+.p-contact {
+  box-sizing: border-box;
+  width: calc(100% - 40px); // 左右20pxずつの余白
+  max-width: 880px;
+  margin: 67px auto 100px;
+
+  @media screen and (max-width: 767px) {
+    margin: 47px auto 108px;
+  }
+
+  &__lead {
+    line-height: 30px;
+  }
+
+  &__form {
+    margin-top: 40px;
+    font-size: 2rem; // 20px
+
+    @media screen and (max-width: 767px) {
+      font-size: 1.8rem; // 18px
+    }
+  }
+
+  &__row {
+    display: grid;
+    grid-template-columns: 220px 1fr; // 左：項目名／右：入力欄
+    gap: 10px 20px;
+    align-items: start;
+
+    & + & {
+      margin-top: 30px;
+    }
+
+    @media screen and (max-width: 767px) {
+      grid-template-columns: 1fr;
+
+      & + & {
+        margin-top: 20px;
+      }
+    }
+  }
+
+  &__button {
+    margin-top: 40px;
+  }
+}

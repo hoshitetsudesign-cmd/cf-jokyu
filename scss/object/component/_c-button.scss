@@ -1,0 +1,28 @@
+.c-button {
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 250px;
+  height: 50px;
+  margin: 0 auto;
+  border: 1px solid #CB0000;
+  border-radius: 0;
+  background-color: #CB0000;
+  color: #fff;
+  font-size: 2.5rem; // 25px
+  text-decoration: none;
+
+  @media screen and (max-width: 767px) {
+    width: 100%;
+    max-width: 500px;
+    font-size: 2rem; // 20px
+  }
+}
+
+/* ボタンのホバー時のスタイル */
+.c-button:hover {
+  background-color: #fff;
+  color: #CB0000;
+  transition: all 0.3s ease;
+}
