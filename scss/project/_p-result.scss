@@ -1,18 +1,9 @@
-
-
-// ３カラムレイアウト-その４
 .p-result {        
     margin: 67px auto 210px;
     // 画像
     &__img {
         margin-bottom: 20px;
         position: relative;
-
-        .c-lavel {
-            position: absolute;
-            top: 0px;
-            left: 0px;
-        }
     }
     // コンテンツ
     &__content {
