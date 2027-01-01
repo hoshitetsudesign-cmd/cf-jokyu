@@ -1,0 +1,14 @@
+.c-pagetop {
+  width: 68px;
+  height: 68px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+
+  &__img {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+}

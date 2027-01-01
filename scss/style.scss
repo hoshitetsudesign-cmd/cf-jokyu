@@ -10,6 +10,7 @@
 
 // projectフォルダ
 @use './project/index';
+@use './project/p-floating';
 @use './project/p-not-found';
 @use './project/p-contact';
 @use './project/p-contact-send';
@@ -19,3 +20,4 @@
 @use './object/component/c-text';
 @use './object/component/c-checkbox';
 @use './object/component/c-input';
+@use './object/component/c-page-top';
