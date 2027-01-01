@@ -3,17 +3,6 @@
 // ３カラムレイアウト-その４
 .p-result {        
     margin: 67px auto 210px;
-    
-    &__inner {
-        max-width: 880px;
-        padding: 0 20px;
-        margin: 40px auto 71px;
-        // flex-box
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        flex-wrap: wrap;
-    }
     // 画像
     &__img {
         margin-bottom: 20px;
@@ -43,13 +32,13 @@
         font-size: 2rem;
         line-height: 25px;
         font-weight: bold;
-        text-align: center;
+        text-align: left;
     }
     &__date {
         color: black;
         font-size: 1.8rem;
         line-height: 32px;
-        text-align: left;
+        text-align: right;
     }
 
 }
